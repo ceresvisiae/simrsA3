@@ -1,6 +1,6 @@
 # MedCore SIMRS: Rawat Jalan
 
-SIMRS khusus **rawat jalan**. Modul lain (farmasi, inventory, logistik, radiologi/PACS, IGD, BDRS, sarana RS) dikerjakan kelompok lain.
+SIMRS khusus **rawat jalan**. Modul lain (farmasi, inventory, logistik, radiologi/PACS, IGD, BDRS, sarana RS) tidak dibuat.
 
 ## Alur
 1. **Pasien daftar sendiri dari portal** (`/register`): isi data diri + email + sandi. **No. Rekam Medis dibuat otomatis oleh sistem**, pasien tidak perlu tahu atau mengetik nomor RM. Kalau NIK pernah didaftarkan di loket dan tanggal lahir cocok, akun ditautkan ke No. RM lama.
